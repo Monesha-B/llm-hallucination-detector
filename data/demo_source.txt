@@ -1,0 +1,9 @@
+# Northstar Electronics: Return and Shipping Policy (fictional demo)
+
+Customers can return unused products within 30 days of delivery with a valid receipt. Refunds go back to the original payment method.
+
+Standard shipping is free on orders above $50. Orders of $50 or less have a $5 shipping charge.
+
+Customer support is available Monday through Friday from 9 AM to 5 PM Eastern Time. Weekend support is not available.
+
+Products damaged during delivery may be exchanged within 14 days after delivery.

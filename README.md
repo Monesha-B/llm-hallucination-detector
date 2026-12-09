@@ -1,6 +1,14 @@
 # LLM Hallucination Detector
 
-**Portfolio Project 4** — Verify AI-generated claims against uploaded documents using a free lexical baseline or optional Gemini semantic verification.
+An open-source, document-grounded AI evaluation tool that flags potentially unsupported or contradictory claims using a free lexical baseline or optional Gemini semantic verification.
+
+[Live demo](https://llm-hallucination-detector-demo.streamlit.app/) · [Contributing guide](CONTRIBUTING.md) · [MIT License](LICENSE)
+
+[![CI - Tests](https://github.com/Monesha-B/llm-hallucination-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Monesha-B/llm-hallucination-detector/actions/workflows/ci.yml)
+
+## Purpose
+
+The project is intended for independent developers, students, researchers and small teams experimenting with document-grounded LLM evaluation. It offers an accessible starting point for inspecting retrieved evidence and reviewing model-generated claims without requiring a paid API. It is an early-stage project, not a production-grade fact checker.
 
 ## Features
 - Paste a source or upload TXT, Markdown, or text-based PDF (up to 2 MB/file).
@@ -16,7 +24,8 @@
 ## Quick start (Mac)
 
 ```bash
-cd ~/Downloads/llm-hallucination-detector
+git clone https://github.com/Monesha-B/llm-hallucination-detector.git
+cd llm-hallucination-detector
 conda create -n hallucination-detector python=3.11 -y
 conda activate hallucination-detector
 python -m pip install -r requirements-dev.txt
@@ -73,3 +82,24 @@ tests/                         Offline pytest tests
 - PDF parsing extracts digital text only; scanned documents need OCR.
 - Limit scope to short documents (20 PDF pages, 35k chars/file) and 12 claims per analysis.
 - Consider an NLI classifier and benchmark dataset for rigorous precision/recall evaluation.
+
+
+## Development roadmap
+
+These are planned improvements, not features that have already been released.
+
+- [ ] Build a labeled benchmark of supported, contradicted and insufficient-evidence claims.
+- [ ] Measure claim-level precision, recall and F1, and report retrieval quality.
+- [ ] Explore natural language inference (NLI) and semantic retrieval baselines.
+- [ ] Introduce a model-provider interface and evaluate additional LLM integrations.
+- [ ] Improve documentation, accessibility and reproducible examples.
+- [ ] Explore a reusable Python API and package distribution.
+- [ ] Improve deployment safeguards, including server-side rate limiting for optional model calls.
+
+## Contributing
+
+Bug reports, documentation improvements and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, testing and contribution guidelines.
+
+## License
+
+Released under the [MIT License](LICENSE). Third-party dependencies retain their respective licenses.
